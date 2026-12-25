@@ -126,8 +126,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       '@types/node-cron':
-        specifier: ^3.0.11
-        version: 3.0.11
+        specifier: ^4.6.0
+        version: 4.6.0
       '@vitest/coverage-v8':
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -874,8 +874,9 @@ packages:
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
 
-  '@types/node-cron@3.0.11':
-    resolution: {integrity: sha512-0ikrnug3/IyneSHqCBeslAhlK2aBfYek1fGo4bP4QnZPmiqSGRK+Oy7ZMisLWkesffJvQ1cqAcBnJC+8+nxIAg==}
+  '@types/node-cron@4.6.0':
+    resolution: {integrity: sha512-W+qhXKkYVo4sZhZ/cDDP/pkgQFNGyQ805+kTYOCz9BOoMiZphFr31gpWur6LY2BdgN9n0gDINbMyo3b102tj+A==}
+    deprecated: This is a stub types definition. node-cron provides its own type definitions, so you do not need this installed.
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
@@ -3130,7 +3131,9 @@ snapshots:
 
   '@types/estree@1.0.9': {}
 
-  '@types/node-cron@3.0.11': {}
+  '@types/node-cron@4.6.0':
+    dependencies:
+      node-cron: 4.6.0
 
   '@types/node@26.6.12':
     dependencies:
