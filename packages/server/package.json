@@ -19,7 +19,7 @@
 		"find-my-way": "^9.10.2",
 		"ip-address": "^10.7.5",
 		"node-cron": "^4.6.0",
-		"undici": "^8.12.3",
+		"undici": "^8.14.1",
 		"xdccjs": "^5.4.11"
 	},
 	"devDependencies": {
